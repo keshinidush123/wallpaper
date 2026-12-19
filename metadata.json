@@ -1,0 +1,6 @@
+{
+  "name": "LCU Craft",
+  "description": "Offline wallpaper studio to customize and set gallery photos, curated artworks, or custom gradient and quote wallpapers on home and lock screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
